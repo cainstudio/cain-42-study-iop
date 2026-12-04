@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "iop-inheritance-organism-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/iop-inheritance-organism-2026-11-29/",
+   "decision_id": "fd_0d4ea5f3c6da465cb3c8a4a2",
+   "ip_flagged": 0,
+   "merkle_root": "6301f3a4bff909da806dee662877586b2ac6514f430913e7e9875c3a09e88cc3",
+   "seal_label": "OMEGA-000000924",
+   "seal_number": 924,
+   "sealed_at": "2026-11-29T13:45:18Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_iop_offline.py: exit 0 \u00b7 }"
+  }
+ }
+}

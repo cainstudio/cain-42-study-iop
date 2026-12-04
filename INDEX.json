@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "iop-inheritance-organism-2026-11-29",
+  "seal": "OMEGA-000000924",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T13:45:18Z",
+  "sealed_merkle_root": "6301f3a4bff909da806dee662877586b2ac6514f430913e7e9875c3a09e88cc3",
+  "root_matches": true,
+  "study_verdict": "CUMULATIVE_INHERITANCE_ORGANISM_SUPPORTED"
+ }
+]
